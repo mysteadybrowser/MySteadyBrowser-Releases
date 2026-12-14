@@ -122,7 +122,7 @@ footer p {
   font-weight: 700;
 }
 
-footer {
+.about { margin-top: 24px; padding: 24px; border: 1px solid #e0e6dc; border-radius: 16px; background: #fff; } .about h2 { margin: 0 0 8px; font-size: 18px; } .about p { margin: 0; color: #65756a; line-height: 1.5; } .about .creator { margin-top: 14px; color: #477a60; font-weight: 700; text-decoration: underline; } footer {
   padding: 28px 4px 0;
   font-size: 13px;
 }
